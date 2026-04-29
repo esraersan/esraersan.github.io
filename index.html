@@ -1,4 +1,72 @@
 ---
-layout: home
-# Index page
+layout: page
+title: "Projects"
 ---
+<div style="margin-bottom: 3rem; text-align: center;">
+  <img
+    src="/assets/img/projects/pharmascopeai.png"
+    alt="PharmaScopeAI"
+    style="width: 100%; max-width: 600px; border-radius: 10px; margin-bottom: 1rem;"
+  >
+  <h3>
+    <a href="https://github.com/esraersan/pharmascope-ai" target="_blank"
+      >PharmaScopeAI — Drug Safety Intelligence Platform</a
+    >
+  </h3>
+  <p>
+    AI-powered pharmacovigilance platform that ingests 31M+ FDA adverse event reports, runs statistical signal detection
+    (PRR/ROR/EBGM), extracts patterns from case narratives with NLP, and cross-references against PubMed literature to
+    generate automated drug safety reports.
+  </p>
+  <p>
+    <code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>pgvector</code> <code>PostgreSQL</code>
+    <code>Docker</code> <code>Streamlit</code>
+  </p>
+</div>
+
+<div style="margin-bottom: 3rem; text-align: center;">
+  <img
+    src="/assets/img/projects/redteam.png"
+    alt="AI Safety Pipeline"
+    style="width: 100%; max-width: 600px; border-radius: 10px; margin-bottom: 1rem;"
+  >
+  <h3>AI Safety Evaluation Pipeline</h3>
+  <p>
+    Automated red-teaming pipeline from Mila × Kids Help Phone Hackathon. 160 adversarial tests across 23 categories and
+    3 languages, exposing 89.4% failure rate. Guardrail classifier achieving F1 0.875 with LLM-as-judge evaluation.
+  </p>
+  <p><code>Python</code> <code>Cohere API</code> <code>LLM-as-Judge</code> <code>Adversarial Testing</code></p>
+</div>
+
+<div style="margin-bottom: 3rem; text-align: center;">
+  <img
+    src="/assets/img/projects/perturbation.png"
+    alt="Perturbation LLM"
+    style="width: 100%; max-width: 600px; border-radius: 10px; margin-bottom: 1rem;"
+  >
+  <h3><a href="https://github.com/esraersan/perturbation-llm" target="_blank">Perturbation-Aware LLM System</a></h3>
+  <p>
+    LoRA fine-tuning pipeline on BioMedLM integrating EMBL-EBI Perturbation Catalogue with scRNA-seq and CRISPR screen
+    data. Evaluation framework comparing fine-tuned vs base model performance on perturbation biology tasks.
+  </p>
+  <p>
+    <code>Python</code> <code>PyTorch</code> <code>LoRA/PEFT</code> <code>Hugging Face</code> <code>EMBL-EBI API</code>
+  </p>
+</div>
+
+<div style="margin-bottom: 3rem; text-align: center;">
+  <img
+    src="/assets/img/projects/neuralcanvas.jpeg"
+    alt="Neural Canvas"
+    style="width: 100%; max-width: 600px; border-radius: 10px; margin-bottom: 1rem;"
+  >
+  <h3>
+    <a href="https://github.com/esraersan/neural-canvas" target="_blank">Neural Canvas — EEG-to-Image Reconstruction</a>
+  </h3>
+  <p>
+    GPU-optimized benchmark comparing 4 EEG encoder architectures across precision levels with RSA alignment to
+    CLIP/DINO/ViT embeddings. SDXL visual reconstruction evaluated via FID, SSIM, LPIPS. Custom Triton GPU kernels
+    achieving 3x throughput.
+  </p>
+  <p><code>Python</code> <code>PyTorch</code> <code>Triton</code> <code>SDXL</code> <code>CLIP</code></p>
+</div>
